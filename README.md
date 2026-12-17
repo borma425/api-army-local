@@ -1,6 +1,97 @@
-# API Army Local downloads
+<div align="center">
+  <img src=".github/media/icon.png" width="108" height="108" alt="">
+  <h1>API Army Local</h1>
+  <p><strong>Your Codex accounts and API keys, working as one team inside Claude Code and Codex.</strong></p>
+  <p>When one account reaches its limit, the next one answers. Everything stays on your device.</p>
+  <p>
+    <a href="https://github.com/borma425/api-army-local-downloads/releases/latest/download/API-Army-Local-Windows-x64-setup.exe"><img src=".github/media/windows-download.png" width="188" height="55" alt="Download the Windows x64 installer"></a>
+    <a href="https://github.com/borma425/api-army-local-downloads/releases/latest/download/API-Army-Local-Linux-x64.deb"><img src=".github/media/linux-download.png" width="188" height="55" alt="Download the Linux x64 Debian package"></a>
+  </p>
+  <p>
+    <a href="https://github.com/borma425/api-army-local-downloads/releases/latest/download/API-Army-Local-Linux-x64.AppImage">Linux AppImage</a> ·
+    <a href="https://github.com/borma425/api-army-local-downloads/releases/latest">Release notes</a> ·
+    <a href="https://github.com/borma425/api-army-local-downloads/releases/latest/download/SHA256SUMS">SHA256SUMS</a>
+  </p>
+</div>
 
-Signed installers and the in-app update feed for API Army Local.
+![The Sources screen shows three Codex accounts with their 5-hour and weekly limits in green, amber and red, plus today's tokens, requests and API value.](.github/media/sources.png)
 
-Download the installer for your system from [Releases](../../releases/latest) and check it against `SHA256SUMS`.
-The app verifies every in-app update with its built-in signing key.
+The screenshots show a demo workspace. Your screen shows your own accounts.
+
+## Get started
+
+1. **Get a CDK.** A CDK is the code that activates API Army Local on one computer. It looks like `LOCAL-XXXXXX-XXXXXX-…`. You get it from the seller.
+2. **Install.** On Windows, run the installer. On Debian or Ubuntu, open the `.deb`. On other Linux systems, make the AppImage executable and open it.
+3. **Activate.** Open API Army Local, paste your CDK and choose **Activate device**.
+4. **Add sources.** In **Sources**, choose **Codex Account** to sign in with ChatGPT, **Gemini** for a Google AI Studio key, or **Custom API** for a cloud or local endpoint.
+5. **Turn on your tool.** In **Integrations**, turn on **Codex** or **Claude Code**. Start a new session in that tool.
+
+## Your CDK
+
+<table>
+  <tr>
+    <td width="50%"><img src=".github/media/activate.png" alt="The activation screen asks for a CDK and has an Activate device button."></td>
+    <td width="50%"><img src=".github/media/license.png" alt="The License page shows the CDK end date and 26 days left."></td>
+  </tr>
+</table>
+
+- **One CDK, one computer.** A CDK activates one device. To move to a new computer, ask the seller to move your CDK.
+- **The term starts when you activate.** A 30-day CDK gives you 30 days from the first activation, not from the day you bought it.
+- **Always know where you stand.** The **License** page shows when your CDK ends and how many days are left. The app warns you 3 days before the end.
+- **Works offline for a day.** The app renews its license every 6 hours while it's open, and keeps working for up to 24 hours without internet.
+- **Renew without losing anything.** If your CDK ends or is paused, the app stops sending requests. Your accounts and settings stay saved. Renew with the seller, then press **Check renewal** or enter your new CDK.
+
+## Sources that work together
+
+Put your accounts and keys in a group. API Army Local sends each request to the first source that can answer. When an account reaches its limit, the request goes to the next source with no error in your tool.
+
+- **Limits you can read in a second.** Each Codex account shows its 5-hour and weekly limits. Green means plenty left, amber means it's getting lower, red means it's low or resting.
+- **Today's numbers.** See tokens, requests and the API value of today's work for every source, plus totals for all of them.
+- **New models turn on by themselves.** When an account starts offering a new model, it's added to the list.
+
+## Use it in Claude Code and Codex
+
+![The Integrations screen shows Codex turned on with Auto effort, Claude Code turned off, and the group and starting model.](.github/media/integrations.png)
+
+- Turn a tool on, and API Army Local points it to a private port on your computer. Turn it off to restore the tool's own settings.
+- **Effort** follows your tool on **Auto**. Pick a level to use it for every request from that tool.
+- Keep the app open while you work. Change models inside Codex or Claude Code as usual.
+
+## Private by design
+
+- Your accounts, tokens and keys are encrypted on your device with your system keychain. They are never sent to the license server.
+- Requests go straight from your computer to the provider you chose.
+- The only request to the license server is the license check. Your CDK is sent only when you activate.
+
+## Updates
+
+API Army Local checks for updates when it starts and again while it stays open. When a new version is out, a window shows what's new. Choose **Update now**, **Later**, or **Skip this version**. Every update is verified with the app's signing key before it installs. You can also choose **Updates** in the app at any time.
+
+## Verify your download
+
+Each release has a `SHA256SUMS` file.
+
+```sh
+# Linux
+sha256sum -c --ignore-missing SHA256SUMS
+```
+
+```powershell
+# Windows PowerShell
+Get-FileHash .\API-Army-Local-Windows-x64-setup.exe -Algorithm SHA256
+```
+
+The Windows installer has no Authenticode signature yet, so SmartScreen may warn you. Choose **More info**, then **Run anyway**.
+
+## Requirements
+
+| System | What you need |
+| --- | --- |
+| Windows | Windows 10 or 11, 64-bit. The installer adds Microsoft WebView2 if it's missing. |
+| Linux | 64-bit Debian, Ubuntu or another distribution with a running Secret Service keychain, such as GNOME Keyring or KWallet. |
+
+## Links
+
+[Download the latest release](https://github.com/borma425/api-army-local-downloads/releases/latest) · [All releases](https://github.com/borma425/api-army-local-downloads/releases)
+
+This repository holds signed installers and the in-app update feed. The app's source code is private.
