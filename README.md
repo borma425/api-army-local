@@ -43,7 +43,11 @@ The screenshots show a demo workspace. Your screen shows your own accounts.
 
 ## Sources that work together
 
-Put your accounts and keys in a group. API Army Local sends each request to the first source that can answer. When an account reaches its limit, the request goes to the next source with no error in your tool.
+There are no groups to set up. Every source you add and leave running joins one shared pool. When two sources have the same model, for example a Codex account and a Custom API that both offer `gpt-5.5`, requests for it are shared between them. When one is busy, resting at its limit or out of balance, the same request goes to the other one, with no error in your tool. Priority decides who goes first, and sources with the same priority take turns.
+
+![The How it works page shows Claude Code asking for gpt-5.5: the Codex account is resting at its limit, so the Custom API answers.](.github/media/how-it-works.png)
+
+The **How it works** page in the app explains this with a short example and shows which of your models have a backup source.
 
 - **Limits you can read in a second.** Each Codex account shows its 5-hour and weekly limits. Green means plenty left, amber means it's getting lower, red means it's low or resting.
 - **Know when each plan ends.** Each Codex account shows how long its ChatGPT plan stays valid, for example *Valid for 23 days*, and when its next limit comes back.
@@ -55,9 +59,11 @@ Put your accounts and keys in a group. API Army Local sends each request to the 
 
 ## Use it in Claude Code and Codex
 
-![The Integrations screen shows Codex turned on with Auto effort, Claude Code turned off, and the group and starting model.](.github/media/integrations.png)
+![The Integrations screen shows Codex turned on with Auto effort, Claude Code turned off, and the starting model with the number of sources that share it.](.github/media/integrations.png)
 
 - Turn a tool on, and API Army Local points it to a private port on your computer. Turn it off to restore the tool's own settings.
+- A tool you turn on stays on after the app restarts or updates, with the same port and key, so open tools keep working.
+- Claude Code loads its tools only when it needs them, so each request is smaller. The **Activity** page shows how much of the input came from the provider's cache.
 - **Effort** follows your tool on **Auto**. Pick a level to use it for every request from that tool.
 - Keep the app running while you work. When you close the window, choose **Keep running in the tray** and your tools keep working. Open the app again from the tray icon or your app menu.
 - Change models inside Codex or Claude Code as usual.
