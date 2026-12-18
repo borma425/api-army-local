@@ -4,13 +4,13 @@
   <p><strong>Your Codex accounts and API keys, working as one team inside Claude Code and Codex.</strong></p>
   <p>When one account reaches its limit, the next one answers. Everything stays on your device.</p>
   <p>
-    <a href="https://github.com/borma425/api-army-local-downloads/releases/latest/download/API-Army-Local-Windows-x64-setup.exe"><img src=".github/media/windows-download.png" width="188" height="55" alt="Download the Windows x64 installer"></a>
-    <a href="https://github.com/borma425/api-army-local-downloads/releases/latest/download/API-Army-Local-Linux-x64.deb"><img src=".github/media/linux-download.png" width="188" height="55" alt="Download the Linux x64 Debian package"></a>
+    <a href="https://github.com/borma425/api-army-local/releases/latest/download/API-Army-Local-Windows-x64-setup.exe"><img src=".github/media/windows-download.png" width="188" height="55" alt="Download the Windows x64 installer"></a>
+    <a href="https://github.com/borma425/api-army-local/releases/latest/download/API-Army-Local-Linux-x64.deb"><img src=".github/media/linux-download.png" width="188" height="55" alt="Download the Linux x64 Debian package"></a>
   </p>
   <p>
-    <a href="https://github.com/borma425/api-army-local-downloads/releases/latest/download/API-Army-Local-Linux-x64.AppImage">Linux AppImage</a> ·
-    <a href="https://github.com/borma425/api-army-local-downloads/releases/latest">Release notes</a> ·
-    <a href="https://github.com/borma425/api-army-local-downloads/releases/latest/download/SHA256SUMS">SHA256SUMS</a>
+    <a href="https://github.com/borma425/api-army-local/releases/latest/download/API-Army-Local-Linux-x64.AppImage">Linux AppImage</a> ·
+    <a href="https://github.com/borma425/api-army-local/releases/latest">Release notes</a> ·
+    <a href="https://github.com/borma425/api-army-local/releases/latest/download/SHA256SUMS">SHA256SUMS</a>
   </p>
 </div>
 
@@ -92,6 +92,6 @@ The Windows installer has no Authenticode signature yet, so SmartScreen may warn
 
 ## Links
 
-[Download the latest release](https://github.com/borma425/api-army-local-downloads/releases/latest) · [All releases](https://github.com/borma425/api-army-local-downloads/releases)
+[Download the latest release](https://github.com/borma425/api-army-local/releases/latest) · [All releases](https://github.com/borma425/api-army-local/releases)
 
 This repository holds signed installers and the in-app update feed. The app's source code is private.
