@@ -14,7 +14,7 @@
   </p>
 </div>
 
-![The Sources screen shows three Codex accounts with their 5-hour and weekly limits in green, amber and red, plus today's tokens, requests and API value.](.github/media/sources.png)
+![The Sources screen shows the gold VIP badge and three Codex accounts with how long each plan stays valid, their 5-hour and weekly limits in green, amber and red, plus today's tokens, requests and API value.](.github/media/sources.png)
 
 The screenshots show a demo workspace. Your screen shows your own accounts.
 
@@ -31,13 +31,13 @@ The screenshots show a demo workspace. Your screen shows your own accounts.
 <table>
   <tr>
     <td width="50%"><img src=".github/media/activate.png" alt="The activation screen asks for a CDK and has an Activate device button."></td>
-    <td width="50%"><img src=".github/media/license.png" alt="The License page shows the CDK end date and 26 days left."></td>
+    <td width="50%"><img src=".github/media/license.png" alt="The License page shows the VIP badge, the CDK end date and 26 days left."></td>
   </tr>
 </table>
 
 - **One CDK, one computer.** A CDK activates one device. To move to a new computer, ask the seller to move your CDK.
 - **The term starts when you activate.** A 30-day CDK gives you 30 days from the first activation, not from the day you bought it.
-- **Always know where you stand.** The **License** page shows when your CDK ends and how many days are left. The app warns you 3 days before the end.
+- **Always know where you stand.** The gold **VIP** badge at the top shows how many days your CDK has left, and the **License** page shows the exact end date. The app warns you 3 days before the end.
 - **Works offline for a day.** The app renews its license every 6 hours while it's open, and keeps working for up to 24 hours without internet.
 - **Renew without losing anything.** If your CDK ends or is paused, the app stops sending requests. Your accounts and settings stay saved. Renew with the seller, then press **Check renewal** or enter your new CDK.
 
@@ -46,6 +46,7 @@ The screenshots show a demo workspace. Your screen shows your own accounts.
 Put your accounts and keys in a group. API Army Local sends each request to the first source that can answer. When an account reaches its limit, the request goes to the next source with no error in your tool.
 
 - **Limits you can read in a second.** Each Codex account shows its 5-hour and weekly limits. Green means plenty left, amber means it's getting lower, red means it's low or resting.
+- **Know when each plan ends.** Each Codex account shows how long its ChatGPT plan stays valid, for example *Valid for 23 days*.
 - **Today's numbers.** See tokens, requests and the API value of today's work for every source, plus totals for all of them.
 - **New models turn on by themselves.** When an account starts offering a new model, it's added to the list.
 
@@ -55,7 +56,8 @@ Put your accounts and keys in a group. API Army Local sends each request to the 
 
 - Turn a tool on, and API Army Local points it to a private port on your computer. Turn it off to restore the tool's own settings.
 - **Effort** follows your tool on **Auto**. Pick a level to use it for every request from that tool.
-- Keep the app open while you work. Change models inside Codex or Claude Code as usual.
+- Keep the app running while you work. When you close the window, choose **Keep running in the tray** and your tools keep working. Open the app again from the tray icon or your app menu.
+- Change models inside Codex or Claude Code as usual.
 
 ## Private by design
 
