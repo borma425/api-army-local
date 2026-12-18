@@ -23,7 +23,7 @@ The screenshots show a demo workspace. Your screen shows your own accounts.
 1. **Get a CDK.** A CDK is the code that activates API Army Local on one computer. It looks like `LOCAL-XXXXXX-XXXXXX-…`. You get it from the seller.
 2. **Install.** On Windows, run the installer. On Debian or Ubuntu, open the `.deb`. On other Linux systems, make the AppImage executable and open it.
 3. **Activate.** Open API Army Local, paste your CDK and choose **Activate device**.
-4. **Add sources.** In **Sources**, choose **Codex Account** to sign in with ChatGPT, **Gemini** for a Google AI Studio key, or **Custom API** for a cloud or local endpoint.
+4. **Add sources.** In **Sources**, choose **Codex Account** to sign in with ChatGPT, **Gemini** for a Google AI Studio key, or **Custom API** for a cloud or local endpoint. For a Codex account, press **Get sign-in link**, then **Open in browser** or **Copy link**. Nothing opens until you choose.
 5. **Turn on your tool.** In **Integrations**, turn on **Codex** or **Claude Code**. Start a new session in that tool.
 
 ## Your CDK
