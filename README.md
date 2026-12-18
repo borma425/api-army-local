@@ -46,7 +46,10 @@ The screenshots show a demo workspace. Your screen shows your own accounts.
 Put your accounts and keys in a group. API Army Local sends each request to the first source that can answer. When an account reaches its limit, the request goes to the next source with no error in your tool.
 
 - **Limits you can read in a second.** Each Codex account shows its 5-hour and weekly limits. Green means plenty left, amber means it's getting lower, red means it's low or resting.
-- **Know when each plan ends.** Each Codex account shows how long its ChatGPT plan stays valid, for example *Valid for 23 days*.
+- **Know when each plan ends.** Each Codex account shows how long its ChatGPT plan stays valid, for example *Valid for 23 days*, and when its next limit comes back.
+- **Limits stay current.** Limits refresh by themselves every few minutes. If an account is signed out, deactivated or blocked, its card says so, with **Sign in again** when that fixes it, and requests skip it.
+- **Use a limit reset.** When OpenAI gives an account reset cards, press **Use a reset** on its card to refill its limits now.
+- **Bedrock keys.** Add a Bedrock key to use Claude models. Only the key is needed: the app sets up the rest and shows the key's balance and end date.
 - **Today's numbers.** See tokens, requests and the API value of today's work for every source, plus totals for all of them.
 - **New models turn on by themselves.** When an account starts offering a new model, it's added to the list.
 
@@ -58,6 +61,7 @@ Put your accounts and keys in a group. API Army Local sends each request to the 
 - **Effort** follows your tool on **Auto**. Pick a level to use it for every request from that tool.
 - Keep the app running while you work. When you close the window, choose **Keep running in the tray** and your tools keep working. Open the app again from the tray icon or your app menu.
 - Change models inside Codex or Claude Code as usual.
+- **Sounds.** Hear a sound when a request fails, when your tool finishes a turn, and when a Claude Code session ends. Turn each one on or off, or use your own audio file.
 
 ## Private by design
 
